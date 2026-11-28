@@ -1,6 +1,6 @@
 # DANCAST
 
-**DANCAST (Deep Autoencoder Network for Casting Surface Anomaly Detection using Unsupervised Learning)** is a deep learning pipeline built to detect surface defects in casting components. It leverages a convolutional autoencoder trained exclusively on non-defective images to identify anomalies by computing reconstruction errors (MAE) and uses KMeans clustering for classification.
+**DANCAST (Deep Autoencoder Network for Casting Surface Anomaly Detection using Unsupervised Learning)** is a encoder-decoder pipeline built to detect surface defects in casting components. It leverages a convolutional autoencoder trained exclusively on non-defective images to identify anomalies by computing reconstruction errors (MAE) and uses KMeans clustering for classification.
 
 ---
 
